@@ -15,7 +15,7 @@ dns:
     - tls://1.0.0.1:853
     - tls://dns.google:853
 proxies:
-  - {name: Vless+reality+tcp+xtls-rprx-vison|ZiYY.love@xray.com, server: 107.174.192.121, port: 40227, reality-opts: {public-key: S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4}, client-fingerprint: chrome, type: vless, uuid: ce4f02c1-b07e-4e5d-a168-52ca9f8a4c42, tls: true, tfo: false, servername: www.microsoft.com, flow: xtls-rprx-vision, skip-cert-verify: false}
+  - {name: Vless+reality+tcp+xtls-rprx-vison|ZiYY.love@xray.com, server: 107.174.192.121, port: 40227, reality-opts: {public-key: S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4}, client-fingerprint: chrome, type: vless, uuid: ce4f02c1-b07e-4e5d-a168-52ca9f8a4c42, tls: true, tfo: false, servername: www.microsoft.com, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true}
 proxy-groups:
   - name: 代理
     type: select
