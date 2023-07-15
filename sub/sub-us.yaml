@@ -21,6 +21,7 @@ proxy-groups:
     type: select
     proxies:
       - Vless+reality+tcp+xtls-rprx-vison|ZiYY.love@xray.com
+      - Trojan+tls+grpc|QM6s.love@xray.com
   - name: 规则外路由选择
     type: select
     proxies:
