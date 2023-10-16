@@ -14,12 +14,12 @@ dns:
     - tls://1.0.0.1:853
     - tls://dns.google:853
 proxies:
-  - {name: Vless+reality+tcp+xtls-rprx-vison|lilaoba@6324.com, server: 107.174.192.121, port: 43017, reality-opts: {public-key: S-g0oP36DShii1uPOnZDSEhp_wQghX6h68PgMivOmD4}, client-fingerprint: ios, type: vless, uuid: 273d81f1-694f-4b1c-b9a5-ae8f2eadb214, tls: true, tfo: false, servername: icloud.cdn-apple.com, flow: xtls-rprx-vision, skip-cert-verify: false}
+  - {name: San Jose|lilaoba@6324.com, server: 107.174.192.121, port: 18618, reality-opts: {public-key: UtL7E0Gmxj3X5JdcPAutpTRKo7K2hugkR0vwk2XroUM}, client-fingerprint: chrome, type: vless, uuid: 4649b781-6d5c-44ff-de65-f2b219ced9f5, tls: true, tfo: false, servername: www.lovelive-anime.jp, flow: xtls-rprx-vision, skip-cert-verify: false}
 proxy-groups:
   - name: 代理
     type: select
     proxies:
-      - Vless+reality+tcp+xtls-rprx-vison|lilaoba@6324.com
+      - San Jose|lilaoba@6324.com
   - name: 规则外路由选择
     type: select
     proxies:
