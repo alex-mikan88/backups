@@ -14,12 +14,14 @@ dns:
     - tls://1.0.0.1:853
     - tls://dns.google:853
 proxies:
-  - {name: San Jose|lilaoba@6324.com, server: 107.174.192.121, port: 18618, reality-opts: {public-key: UtL7E0Gmxj3X5JdcPAutpTRKo7K2hugkR0vwk2XroUM}, client-fingerprint: chrome, type: vless, uuid: 4649b781-6d5c-44ff-de65-f2b219ced9f5, tls: true, tfo: false, servername: www.lovelive-anime.jp, flow: xtls-rprx-vision, skip-cert-verify: false}
+  - {name: San Jose|Vless, server: 107.174.192.121, port: 14716, reality-opts: {public-key: rwpbqas_HY8knlW0fFSIeUrjgBXHBzSNboflsLD8elA}, client-fingerprint: ios, type: vless, uuid: 98fb0ba0-fc6c-4b62-e16f-025bc06fcc46, tls: true, tfo: false, servername: icloud.cdn-apple.com, flow: xtls-rprx-vision, skip-cert-verify: false}
+  - {name: "San Jose|Hysteria2", type: hysteria2, server: 107.174.192.121, port: 43615, up: "200 Mbps", down: "1000 Mbps", password: a94ad2b9-9efd-4cfe-be3a-73453514dc2c, obfs: salamander, obfs-password: a94ad2b9-9efd-4cfe-be3a-73453514dc2c, skip-cert-verify: true}
 proxy-groups:
   - name: 代理
     type: select
     proxies:
-      - San Jose|lilaoba@6324.com
+      - San Jose|Vless
+      - San Jose|Hysteria2
   - name: 规则外路由选择
     type: select
     proxies:
