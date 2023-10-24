@@ -14,14 +14,14 @@ dns:
     - tls://1.0.0.1:853
     - tls://dns.google:853
 proxies:
-  - {name: San Jose|Vless, server: 107.174.192.121, port: 14716, reality-opts: {public-key: rwpbqas_HY8knlW0fFSIeUrjgBXHBzSNboflsLD8elA}, client-fingerprint: ios, type: vless, uuid: 98fb0ba0-fc6c-4b62-e16f-025bc06fcc46, tls: true, tfo: false, servername: icloud.cdn-apple.com, flow: xtls-rprx-vision, skip-cert-verify: false}
-  - {name: "San Jose|Hysteria2", type: hysteria2, server: 107.174.192.121, port: 43615, up: "200 Mbps", down: "1000 Mbps", password: a94ad2b9-9efd-4cfe-be3a-73453514dc2c, obfs: salamander, obfs-password: a94ad2b9-9efd-4cfe-be3a-73453514dc2c, skip-cert-verify: true}
+- {name: "San Jose vless-reality-vision", type: vless, server: 107.174.192.121, port: 10492, uuid: deed68ff-e06a-4e93-9ec1-5e338af47e57, network: tcp, udp: true, tls: true, servername: addons.mozilla.org, flow: xtls-rprx-vision, client-fingerprint: chrome, reality-opts: {public-key: tXIv57b0ZfQ0oDtMgScikEtP7jLS6xBocm-ayCkq5Ac, short-id: ""} }
+- {name: "San Jose hysteria2", type: hysteria2, server: 107.174.192.121, port: 10493, up: "1000 Mbps", down: "1000 Mbps", password: deed68ff-e06a-4e93-9ec1-5e338af47e57, obfs: salamander, obfs-password: deed68ff-e06a-4e93-9ec1-5e338af47e57, skip-cert-verify: true}
 proxy-groups:
   - name: 代理
     type: select
     proxies:
-      - San Jose|Vless
-      - San Jose|Hysteria2
+      - San Jose vless-reality-vision
+      - San Jose hysteria2
   - name: 规则外路由选择
     type: select
     proxies:
