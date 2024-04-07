@@ -14,14 +14,16 @@ dns:
     - tls://1.0.0.1:853
     - tls://dns.google:853
 proxies:
-- {name: "San Jose vless-reality-vision", type: vless, server: 107.174.192.121, port: 10492, uuid: deed68ff-e06a-4e93-9ec1-5e338af47e57, network: tcp, udp: true, tls: true, servername: addons.mozilla.org, flow: xtls-rprx-vision, client-fingerprint: chrome, reality-opts: {public-key: tXIv57b0ZfQ0oDtMgScikEtP7jLS6xBocm-ayCkq5Ac, short-id: ""} }
-- {name: "San Jose hysteria2", type: hysteria2, server: 107.174.192.121, port: 10493, up: "1000 Mbps", down: "1000 Mbps", password: deed68ff-e06a-4e93-9ec1-5e338af47e57, obfs: salamander, obfs-password: deed68ff-e06a-4e93-9ec1-5e338af47e57, skip-cert-verify: true}
+  - {name: "racknerd-265791 xtls-reality", type: vless, server: 107.174.192.121, port: 51000, uuid: 1e3350f9-d905-4e5b-bf8c-f435c31aa30c, network: tcp, udp: true, tls: true, servername: addons.mozilla.org, client-fingerprint: chrome, reality-opts: {public-key: 2VAwHnjWf5cPceGNuSc-glurrcDqGxst8ZsUUA0e91k, short-id: ""}, smux: { enabled: true, protocol: 'h2mux', padding: true, max-connections: '8', min-streams: '16', statistic: true, only-tcp: false } }
+  - {name: "racknerd-265791 hysteria2", type: hysteria2, server: 107.174.192.121, port: 51001, up: "200 Mbps", down: "1000 Mbps", password: 1e3350f9-d905-4e5b-bf8c-f435c31aa30c, skip-cert-verify: true}
+  - {name: "racknerd-265791 tuic", type: tuic, server: 107.174.192.121, port: 51002, uuid: 1e3350f9-d905-4e5b-bf8c-f435c31aa30c, password: 1e3350f9-d905-4e5b-bf8c-f435c31aa30c, alpn: [h3], disable-sni: true, reduce-rtt: true, request-timeout: 8000, udp-relay-mode: native, congestion-controller: bbr, skip-cert-verify: true}
 proxy-groups:
   - name: 代理
     type: select
     proxies:
-      - San Jose vless-reality-vision
-      - San Jose hysteria2
+      - racknerd-265791 xtls-reality
+      - racknerd-265791 hysteria2
+      - racknerd-265791 tuic
   - name: 规则外路由选择
     type: select
     proxies:
