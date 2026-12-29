@@ -1,8 +1,8 @@
-hysteria://62.210.70.191:33221/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11&downmbps=55&alpn=h3&obfs=#%F0%9F%87%AB%F0%9F%87%B7%20FR-hysteria%20%7C%200-1
-hysteria://137.175.82.41:45678/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11&downmbps=55&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%200-0
-hysteria://137.175.82.42:25671/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11&downmbps=55&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%201-0
-hysteria://137.175.82.43:25672/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11&downmbps=55&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%202-0
-hysteria://137.175.82.44:25673/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11&downmbps=55&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%203-0
+hysteria://62.210.70.191:33221/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=11%20Mbps&downmbps=55%20Mbps&alpn=h3&obfs=#%F0%9F%87%AB%F0%9F%87%B7%20FR-hysteria%20%7C%200-1
+hysteria://137.175.82.41:45678/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=80&downmbps=100&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%200-0
+hysteria://137.175.82.42:25671/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=80&downmbps=100&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%201-0
+hysteria://137.175.82.43:25672/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=80&downmbps=100&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%202-0
+hysteria://137.175.82.44:25673/?protocol=udp&insecure=1&peer=bing.com&auth=dongtaiwang.com&upmbps=80&downmbps=100&alpn=h3&obfs=#%F0%9F%87%BA%F0%9F%87%B8%20US-Hysteria%20%7C%203-0
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000/?sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20FR-Hysteria2%20%7C%200-0
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000/?sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20FR-Hysteria2%20%7C%201-0
 hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::7]:22000/?sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20FR-Hysteria2%20%7C%202-0
